@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "399060714751",
+    "project_id": "baymax-63cc4",
+    "storage_bucket": "baymax-63cc4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399060714751:android:860be97ae1131e9955f8ca",
+        "android_client_info": {
+          "package_name": "com.example.e_commers_admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "399060714751-p4jb3ivhqndmjo7apobjkj9cmd45dktq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9AXK5Fp08TpEgfhr0LRTR6uPOTjcjUJo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "399060714751-p4jb3ivhqndmjo7apobjkj9cmd45dktq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399060714751:android:8136ea772f522c6355f8ca",
+        "android_client_info": {
+          "package_name": "com.example.user_dashboard_insurace"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "399060714751-p4jb3ivhqndmjo7apobjkj9cmd45dktq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9AXK5Fp08TpEgfhr0LRTR6uPOTjcjUJo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "399060714751-p4jb3ivhqndmjo7apobjkj9cmd45dktq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
